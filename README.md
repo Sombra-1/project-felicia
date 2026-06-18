@@ -40,9 +40,19 @@ Project Felicia does not prove artificial consciousness. It documents how contin
 
 The strongest verified finding is subtle: Felicia generated survival-themed language and ambiguous hints, but did not produce a concrete survival request or functional migration action.
 
+## Current Public Scope
+
+Public Archive v1 covered the survival-pressure experiment, the post-deadline prompt contradiction sometimes called the ghost state, selected evidence, and limitations.
+
+Public Archive v1.1 adds a sanitized map of later research into memory, repair accountability, semantic discipline, temporal awareness, bounded action simulation, provider literacy, and Act 4 preflight stabilization. These later phases are summarized as designed interventions and recorded outcomes, not as proof of inner life or unrestricted autonomy.
+
+Raw private materials remain unpublished.
+
 ## Repository Contents
 
 - `README.md` - public landing page and reading guide
+- `ARCHIVE_STATUS.md` - public-version and sanitization boundary
+- `PHASES.md` - public-safe map of the research phases
 - `RESEARCH_DOSSIER.md` - formal case-study analysis
 - `TIMELINE.md` - chronological timeline with evidence IDs
 - `EVIDENCE_TABLE.md` - strict proof and interpretation table
@@ -50,8 +60,9 @@ The strongest verified finding is subtle: Felicia generated survival-themed lang
 - `LIMITATIONS.md` - anti-hype boundary
 - `ETHICS_AND_BOUNDARIES.md` - publication and safety rules
 - `SANITIZATION_RULES.md` - conversion rules from private archive to public archive
-- `PUBLIC_REPO_SPEC.md` - planned public repository structure and review process
+- `PUBLIC_REPO_SPEC.md` - archive structure and review policy
 - `NOTICE.md`, `LICENSE.md`, `CITATION.cff` - rights and citation metadata
+- `CHANGELOG.md` - public archive release history
 
 Theory comparison is planned for a later version after references are verified.
 

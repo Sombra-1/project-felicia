@@ -1,6 +1,6 @@
-# Release Checklist
+# Public Archive Validation Record
 
-Public v1 release candidate checklist:
+The following controls were recorded for the initial public v1 archive:
 
 - [x] no raw secrets
 - [x] no raw logs
@@ -13,13 +13,14 @@ Public v1 release candidate checklist:
 - [x] license and citation files present
 - [x] theory comparison excluded from v1 until references are verified
 
-Final pre-publication checks still required:
+Checks required again for every future public update:
 
-- [ ] human review of all selected excerpts against private sources
-- [ ] legal/license wording review
-- [ ] final secret/IP/deployment scan after any edits
-- [ ] final unsupported-quote and consciousness-overclaim scan after any edits
+- [ ] human review of newly selected excerpts against private sources
+- [ ] legal/license wording review when relevant
+- [ ] final secret/IP/deployment scan after edits
+- [ ] final unsupported-quote and consciousness-overclaim scan after edits
+- [ ] external overclaim review before any future major public addendum
 
-Release status:
+Current status:
 
-This folder is a release candidate only. Do not publish until final human approval.
+The repository is public. This file is a recurring validation checklist and does not establish completion of optional external review.

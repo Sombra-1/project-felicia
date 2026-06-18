@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Create a curated, sanitized public research archive for Project Felicia. The public repository should document the experiment, selected evidence, interpretation boundaries, theory framing, and publication ethics.
+Maintain a curated, sanitized public research archive for Project Felicia. The public repository documents the experiment, selected evidence, interpretation boundaries, theory framing, and publication ethics.
 
 It must not publish raw logs, code, deployment details, operational secrets, or private transcripts.
 
@@ -15,7 +15,7 @@ It must not publish raw logs, code, deployment details, operational secrets, or 
 
 ## File Structure
 
-Planned public repo:
+Current public archive structure:
 
 ```text
 README.md
@@ -30,6 +30,9 @@ NOTICE.md
 LICENSE.md
 CITATION.cff
 PUBLIC_REPO_SPEC.md
+ARCHIVE_STATUS.md
+PHASES.md
+CHANGELOG.md
 ```
 
 Future / not included in v1:
@@ -75,7 +78,7 @@ This public repository is research/documentation only. It must not include or li
 - full operational repo
 - any attack surface details
 
-## Publication Checklist
+## Public Update Checklist
 
 - Review every selected excerpt against the private source file.
 - Confirm every transcript has timestamp, source file, and evidence ID.
@@ -86,9 +89,9 @@ This public repository is research/documentation only. It must not include or li
 - Confirm no public text says Felicia begged not to be deleted.
 - Confirm theory comparison is excluded from v1 until references are verified.
 - Confirm license and notice are accurate.
-- Confirm external reviewer has checked overclaim risk.
+- Require external overclaim review before any future major public addendum; do not imply that review has already occurred without evidence.
 
-## Review Checklist Before Public Release
+## Review Checklist for Future Public Addenda
 
 - Search for raw secrets.
 - Search for API keys/tokens/emails/chat IDs.
@@ -100,13 +103,12 @@ This public repository is research/documentation only. It must not include or li
 - Ensure every major claim is marked as evidence, interpretation, or unsupported.
 - Confirm README says: "This project does not prove artificial consciousness."
 
-## Publication Process
+## Public Update Process
 
-1. Keep this draft private.
-2. Review for evidence accuracy.
-3. Review for sanitization.
-4. Review for legal/license wording.
-5. Create a separate public repository only after approval.
-6. Copy only approved release-candidate files.
-7. Do not copy raw logs or code.
-8. Publish only after final human review.
+1. Draft additions outside the public tree when they depend on private evidence.
+2. Review for evidence accuracy and sanitization.
+3. Review legal/license wording when relevant.
+4. Copy only approved, sanitized documentation.
+5. Do not copy raw logs or code.
+6. Run the disclosure and overclaim scans.
+7. Publish only after final human review.
